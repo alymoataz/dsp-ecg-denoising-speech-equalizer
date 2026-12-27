@@ -17,7 +17,7 @@ MATLAB implementation of two digital signal processing tasks:
 
 ## Requirements
 
-- MATLAB (tested on R20xx, adjust if you're on something else)
+- MATLAB (tested on R2026, adjust if you're on something else)
 - Signal Processing Toolbox (for `fir1`, `butter`, `cheby1`, `resample`, and related functions; see the note below)
 
 ## How to run
