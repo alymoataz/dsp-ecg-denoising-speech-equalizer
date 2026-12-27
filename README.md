@@ -69,6 +69,4 @@ Sampling rate is 360 Hz. The FIR cascade has linear phase but a group delay of r
 
 `100.dat` is Record 100 from the MIT-BIH Arrhythmia Database, available from PhysioNet under the Open Data Commons Attribution License. `harvard.wav` is the standard Harvard Sentences speech sample.
 
-## Author
 
-<your name>, <course>, <term>
